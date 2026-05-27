@@ -3,7 +3,6 @@ import About from "./components/About";
 import IncludedBanner from "./components/IncludedBanner";
 import Reviews from "./components/Reviews";
 import GlutenFree from "./components/GlutenFree";
-import ImagePlaceholder from "./components/ImagePlaceholder";
 import Link from "next/link";
 
 const featuredDishes = [
@@ -90,14 +89,19 @@ export default function Home() {
                 key={dish.name}
                 className="bg-white border border-gray-100 flex flex-col overflow-hidden hover:border-[#A8884A]/20 transition-colors duration-300"
               >
-                <ImagePlaceholder label={dish.name} className="h-44" />
+                {/* Placeholder image — replace src with real photo when available */}
+                <img
+                  src={`https://placehold.co/600x400/F2EFE9/A8884A?text=${encodeURIComponent(dish.name)}`}
+                  alt={dish.name}
+                  className="w-full h-44 object-cover"
+                />
                 <div className="p-5 flex flex-col flex-1 border-t border-[#A8884A]/10">
-                  <div className="flex items-center justify-between mb-2">
+                  <div className="flex items-center justify-between mb-3">
                     <span className="text-[8px] uppercase tracking-[0.2em] text-[#A8884A]">{dish.category}</span>
                     <span className="text-[8px] uppercase tracking-[0.15em] text-[#6B6B6B]">{dish.badge}</span>
                   </div>
                   <h3
-                    className="text-[#0F0F0F] text-base font-light mb-2 leading-snug"
+                    className="text-[#0F0F0F] text-2xl font-light mb-2 leading-snug"
                     style={{ fontFamily: "var(--font-display), serif" }}
                   >
                     {dish.name}
@@ -106,7 +110,7 @@ export default function Home() {
                     {dish.description}
                   </p>
                   <p
-                    className="text-[#A8884A] text-sm font-light mt-3"
+                    className="text-[#A8884A] text-base font-light mt-3"
                     style={{ fontFamily: "var(--font-display), serif" }}
                   >
                     {dish.price}
@@ -141,12 +145,21 @@ export default function Home() {
             <div className="w-10 h-px bg-[#A8884A]/30 mx-auto mt-4" />
           </div>
           <div className="grid grid-cols-2 md:grid-cols-3 gap-3">
-            <ImagePlaceholder label="Dining Room Interior" className="aspect-[4/3]" />
-            <ImagePlaceholder label="Stone Oven Pizza" className="aspect-[4/3]" />
-            <ImagePlaceholder label="Homemade Pasta" className="aspect-[4/3]" />
-            <ImagePlaceholder label="Full Bar" className="aspect-[4/3]" />
-            <ImagePlaceholder label="Private Event Setup" className="aspect-[4/3]" />
-            <ImagePlaceholder label="Restaurant Exterior" className="aspect-[4/3]" />
+            {[
+              "Dining Room Interior",
+              "Stone Oven Pizza",
+              "Homemade Pasta",
+              "Full Bar",
+              "Private Event Setup",
+              "Restaurant Exterior",
+            ].map((label) => (
+              <img
+                key={label}
+                src={`https://placehold.co/800x600/F2EFE9/A8884A?text=${encodeURIComponent(label)}`}
+                alt={label}
+                className="w-full aspect-[4/3] object-cover"
+              />
+            ))}
           </div>
         </div>
       </section>

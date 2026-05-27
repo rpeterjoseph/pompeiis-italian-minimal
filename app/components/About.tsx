@@ -121,7 +121,7 @@ export default function About() {
                     {item.icon}
                   </div>
                   <h3
-                    className="text-[#0F0F0F] text-sm font-light mb-1.5"
+                    className="text-[#0F0F0F] text-xl font-light mb-1.5"
                     style={{ fontFamily: "var(--font-display), serif" }}
                   >
                     {item.title}

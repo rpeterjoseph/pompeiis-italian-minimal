@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Cormorant_Garamond, DM_Sans } from "next/font/google";
+import { Cormorant_Garamond, Titillium_Web } from "next/font/google";
 import "./globals.css";
 import Navbar from "./components/Navbar";
 import Footer from "./components/Footer";
@@ -12,9 +12,9 @@ const cormorant = Cormorant_Garamond({
   display: "swap",
 });
 
-const dmSans = DM_Sans({
+const titillium = Titillium_Web({
   subsets: ["latin"],
-  weight: ["300", "400", "500"],
+  weight: ["300", "400", "600"],
   variable: "--font-sans",
   display: "swap",
 });
@@ -79,14 +79,14 @@ const jsonLd = {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" className={`${cormorant.variable} ${dmSans.variable}`}>
+    <html lang="en" className={`${cormorant.variable} ${titillium.variable}`}>
       <head>
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
         />
       </head>
-      <body style={{ fontFamily: "var(--font-sans), 'DM Sans', sans-serif" }}>
+      <body style={{ fontFamily: "var(--font-sans), 'Titillium Web', sans-serif" }}>
         <Navbar />
         {children}
         <Footer />
