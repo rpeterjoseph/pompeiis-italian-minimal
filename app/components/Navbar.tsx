@@ -83,7 +83,7 @@ export default function Navbar() {
 
           {/* Mobile hamburger */}
           <button
-            className="md:hidden text-white/40 hover:text-white p-2 transition-colors"
+            className="md:hidden text-white/40 hover:text-white p-3 -mr-3 transition-colors"
             onClick={() => setOpen(!open)}
             aria-expanded={open}
             aria-label="Toggle menu"
@@ -107,7 +107,7 @@ export default function Navbar() {
               key={link.href}
               href={link.href}
               onClick={() => setOpen(false)}
-              className={`block py-3 text-[9px] uppercase tracking-[0.28em] border-b border-white/5 transition-colors ${
+              className={`block py-4 text-[9px] uppercase tracking-[0.28em] border-b border-white/5 transition-colors ${
                 isActive(link.href)
                   ? "text-[#A8884A]"
                   : "text-white/40 hover:text-white"
@@ -118,7 +118,7 @@ export default function Navbar() {
           ))}
           <a
             href="tel:+18109663400"
-            className="mt-5 block text-[9px] uppercase tracking-[0.22em] text-[#A8884A]"
+            className="mt-4 block py-4 text-[9px] uppercase tracking-[0.22em] text-[#A8884A]"
           >
             (810) 966-3400
           </a>

@@ -56,8 +56,8 @@ export default function Reviews() {
           <div className="inline-flex items-center gap-6 border border-[#A8884A]/20 px-8 py-4 bg-white">
             <div className="text-center">
               <div
-                className="text-3xl font-light text-[#0F0F0F]"
-                style={{ fontFamily: "var(--font-display), serif" }}
+                className="text-3xl font-normal text-[#0F0F0F]"
+                style={{ fontFamily: "var(--font-serif), serif" }}
               >
                 4.5
               </div>
@@ -67,8 +67,8 @@ export default function Reviews() {
             <div className="w-px h-10 bg-[#A8884A]/15" />
             <div className="text-left">
               <p
-                className="text-[#0F0F0F] text-sm font-light"
-                style={{ fontFamily: "var(--font-display), serif" }}
+                className="text-[#0F0F0F] text-sm font-normal"
+                style={{ fontFamily: "var(--font-serif), serif" }}
               >
                 #6 of 104 Restaurants
               </p>
@@ -112,8 +112,8 @@ export default function Reviews() {
           ].map((item) => (
             <div key={item.label} className="text-center bg-white py-8 px-4">
               <div
-                className="text-3xl font-light text-[#A8884A] mb-1"
-                style={{ fontFamily: "var(--font-display), serif" }}
+                className="text-3xl font-normal text-[#A8884A] mb-1"
+                style={{ fontFamily: "var(--font-serif), serif" }}
               >
                 {item.stat}
               </div>

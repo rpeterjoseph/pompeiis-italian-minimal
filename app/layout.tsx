@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Cormorant_Garamond, Titillium_Web } from "next/font/google";
+import { Cormorant_Garamond, Libre_Baskerville, Titillium_Web } from "next/font/google";
 import "./globals.css";
 import Navbar from "./components/Navbar";
 import Footer from "./components/Footer";
@@ -9,6 +9,14 @@ const cormorant = Cormorant_Garamond({
   weight: ["300", "400", "600", "700"],
   style: ["normal", "italic"],
   variable: "--font-display",
+  display: "swap",
+});
+
+const libreBaskerville = Libre_Baskerville({
+  subsets: ["latin"],
+  weight: ["400", "700"],
+  style: ["normal", "italic"],
+  variable: "--font-serif",
   display: "swap",
 });
 
@@ -79,7 +87,7 @@ const jsonLd = {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" className={`${cormorant.variable} ${titillium.variable}`}>
+    <html lang="en" className={`${cormorant.variable} ${libreBaskerville.variable} ${titillium.variable}`}>
       <head>
         <script
           type="application/ld+json"

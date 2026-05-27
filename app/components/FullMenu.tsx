@@ -226,7 +226,7 @@ export default function FullMenu() {
                       <div className="flex items-center gap-2 flex-wrap">
                         <span
                           className="font-semibold text-[#0F0F0F] text-sm leading-snug"
-                          style={{ fontFamily: "var(--font-display), serif" }}
+                          style={{ fontFamily: "var(--font-serif), serif" }}
                         >
                           {item.name}
                         </span>
@@ -246,7 +246,7 @@ export default function FullMenu() {
                     {item.price && (
                       <span
                         className="font-bold text-sm flex-shrink-0 mt-0.5"
-                        style={{ color: cat.color }}
+                        style={{ color: cat.color, fontFamily: "var(--font-serif), serif" }}
                       >
                         {item.price}
                       </span>

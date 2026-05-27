@@ -52,8 +52,8 @@ export default function Home() {
           ].map((item) => (
             <div key={item.label}>
               <p
-                className="text-[#A8884A] text-lg font-light"
-                style={{ fontFamily: "var(--font-display), serif" }}
+                className="text-[#A8884A] text-lg font-normal"
+                style={{ fontFamily: "var(--font-serif), serif" }}
               >
                 {item.stat}
               </p>
@@ -110,8 +110,8 @@ export default function Home() {
                     {dish.description}
                   </p>
                   <p
-                    className="text-[#A8884A] text-base font-light mt-3"
-                    style={{ fontFamily: "var(--font-display), serif" }}
+                    className="text-[#A8884A] text-base mt-3"
+                    style={{ fontFamily: "var(--font-serif), serif" }}
                   >
                     {dish.price}
                   </p>
