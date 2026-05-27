@@ -5,20 +5,11 @@ export default function Hero() {
       className="relative min-h-screen flex items-center justify-center overflow-hidden bg-[#0F0F0F]"
       aria-label="Hero section"
     >
-      {/*
-        ── HERO BACKGROUND PHOTO SLOT ───────────────────────────────────
-        Add a full-bleed restaurant/food photo here:
-        1. Copy photo  →  /public/images/hero-bg.jpg
-        2. Add `import Image from "next/image";` at top of file
-        3. Replace this comment block with:
-           <Image
-             src="/images/hero-bg.jpg"
-             alt="Pompeii's Pizzeria interior"
-             fill
-             className="object-cover object-center z-0 opacity-30"
-             priority
-           />
-        ─────────────────────────────────────────────────────────────── */}
+      <img
+        src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=1920&q=80"
+        alt="Pompeii's Pizzeria interior"
+        className="absolute inset-0 w-full h-full object-cover object-center z-0 opacity-30"
+      />
 
       <div className="relative z-10 text-center px-6 sm:px-8 max-w-4xl mx-auto pt-20">
 
