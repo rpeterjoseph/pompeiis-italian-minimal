@@ -31,21 +31,14 @@ export default function Navbar() {
 
           {/* Brand */}
           <Link href="/" className="flex items-center gap-3" aria-label="Pompeii's Pizzeria home">
-            {/*
-              ── ICON LOGO SLOT ───────────────────────────────────────────
-              1. Copy logo  →  /public/images/logo-icon.png
-              2. Replace this div with:
-                 import Image from "next/image";
-                 <Image src="/images/logo-icon.png" width={28} height={28} alt="Pompeii's" className="object-contain" />
-              ─────────────────────────────────────────────────────────── */}
-            <div
-              className="w-7 h-7 border border-dashed border-[#A8884A]/40 flex items-center justify-center flex-shrink-0"
-              title="Add logo-icon.png to /public/images/"
-            >
-              <svg className="w-3.5 h-3.5 text-[#A8884A]/40" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z" />
-              </svg>
-            </div>
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img
+              src="/images/logo-icon-white.png"
+              width={32}
+              height={32}
+              alt="Pompeii's"
+              className="object-contain flex-shrink-0"
+            />
             <span
               className="text-base font-light tracking-[0.22em] text-white uppercase"
               style={{ fontFamily: "var(--font-display), serif" }}
