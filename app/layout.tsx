@@ -1,20 +1,21 @@
 import type { Metadata } from "next";
-import { Oranienbaum, Lato } from "next/font/google";
+import { Cormorant_Garamond, DM_Sans } from "next/font/google";
 import "./globals.css";
 import Navbar from "./components/Navbar";
 import Footer from "./components/Footer";
 
-const oranienbaum = Oranienbaum({
+const cormorant = Cormorant_Garamond({
   subsets: ["latin"],
-  weight: ["400"],
-  variable: "--font-oranienbaum",
+  weight: ["300", "400", "600", "700"],
+  style: ["normal", "italic"],
+  variable: "--font-display",
   display: "swap",
 });
 
-const lato = Lato({
+const dmSans = DM_Sans({
   subsets: ["latin"],
-  weight: ["300", "400", "700"],
-  variable: "--font-lato",
+  weight: ["300", "400", "500"],
+  variable: "--font-sans",
   display: "swap",
 });
 
@@ -78,14 +79,14 @@ const jsonLd = {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" className={`${oranienbaum.variable} ${lato.variable}`}>
+    <html lang="en" className={`${cormorant.variable} ${dmSans.variable}`}>
       <head>
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
         />
       </head>
-      <body style={{ fontFamily: "var(--font-lato), Lato, sans-serif" }}>
+      <body style={{ fontFamily: "var(--font-sans), 'DM Sans', sans-serif" }}>
         <Navbar />
         {children}
         <Footer />

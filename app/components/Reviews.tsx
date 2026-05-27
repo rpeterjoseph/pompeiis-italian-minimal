@@ -18,11 +18,11 @@ const reviews = [
 
 function StarRating({ rating }: { rating: number }) {
   return (
-    <div className="flex gap-0.5" aria-label={`${rating} out of 5 stars`}>
+    <div className="flex gap-1" aria-label={`${rating} out of 5 stars`}>
       {[1, 2, 3, 4, 5].map((star) => (
         <svg
           key={star}
-          className={`w-4 h-4 ${star <= rating ? "text-[#D4941A]" : "text-gray-300"}`}
+          className={`w-2.5 h-2.5 ${star <= rating ? "text-[#A8884A]" : "text-[#A8884A]/15"}`}
           fill="currentColor"
           viewBox="0 0 20 20"
         >
@@ -35,84 +35,93 @@ function StarRating({ rating }: { rating: number }) {
 
 export default function Reviews() {
   return (
-    <section id="reviews" className="py-20 bg-[#FFF8EE]" aria-label="Customer reviews">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="text-center mb-12">
-          <p className="text-[#C8332A] text-sm font-semibold tracking-[0.2em] uppercase mb-3">
-            What Our Guests Say
+    <section id="reviews" className="py-24 bg-[#F9F7F4]" aria-label="Customer reviews">
+      <div className="max-w-7xl mx-auto px-6 lg:px-8">
+
+        {/* Header */}
+        <div className="text-center mb-14">
+          <p className="text-[9px] uppercase tracking-[0.4em] text-[#A8884A]/60 mb-5">
+            Guest Reviews
           </p>
           <h2
-            className="text-4xl sm:text-5xl font-bold text-[#1E0E05] mb-4"
-            style={{ fontFamily: "var(--font-oranienbaum), serif" }}
+            className="text-4xl sm:text-5xl font-light text-[#0F0F0F] mb-5"
+            style={{ fontFamily: "var(--font-display), serif" }}
           >
-            Loved by the
-            <span className="text-[#C8332A] italic"> Blue Water Community</span>
+            Loved by the{" "}
+            <em className="text-[#A8884A] not-italic">Community</em>
           </h2>
-          <div className="w-16 h-1 bg-[#D4941A] mx-auto mb-6 rounded-full" />
+          <div className="w-12 h-px bg-[#A8884A]/30 mx-auto mb-8" />
 
-          <div className="inline-flex items-center gap-4 bg-white border border-[#D4941A]/20 rounded-2xl px-6 py-4 shadow-sm">
+          {/* Rating badge */}
+          <div className="inline-flex items-center gap-6 border border-[#A8884A]/20 px-8 py-4 bg-white">
             <div className="text-center">
               <div
-                className="text-4xl font-bold text-[#1E0E05]"
-                style={{ fontFamily: "var(--font-oranienbaum), serif" }}
+                className="text-3xl font-light text-[#0F0F0F]"
+                style={{ fontFamily: "var(--font-display), serif" }}
               >
                 4.5
               </div>
               <StarRating rating={5} />
-              <p className="text-xs text-gray-500 mt-1">on Tripadvisor</p>
+              <p className="text-[9px] uppercase tracking-[0.2em] text-[#6B6B6B] mt-1">Tripadvisor</p>
             </div>
-            <div className="w-px h-12 bg-gray-200" />
+            <div className="w-px h-10 bg-[#A8884A]/15" />
             <div className="text-left">
-              <p className="font-semibold text-[#1E0E05] text-sm">#6 of 104 Restaurants</p>
-              <p className="text-gray-500 text-xs">in Port Huron · 179 reviews</p>
-              <p className="text-[#3D5C34] text-xs font-medium mt-1">Family-Friendly · Local Favorite</p>
+              <p
+                className="text-[#0F0F0F] text-sm font-light"
+                style={{ fontFamily: "var(--font-display), serif" }}
+              >
+                #6 of 104 Restaurants
+              </p>
+              <p className="text-[9px] uppercase tracking-[0.15em] text-[#6B6B6B] mt-0.5">
+                in Port Huron · 179 reviews
+              </p>
             </div>
           </div>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-12">
+        {/* Review cards */}
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-14">
           {reviews.map((review, i) => (
             <article
               key={i}
-              className="bg-white rounded-2xl p-6 shadow-sm hover:shadow-md transition-shadow duration-300 border border-gray-100"
+              className="bg-white border border-gray-100 p-7"
             >
-              <div className="flex items-center justify-between mb-4">
+              <div className="mb-4">
                 <StarRating rating={review.rating} />
-                <span className="text-xs text-gray-400 bg-gray-50 px-2 py-1 rounded-full">Tripadvisor</span>
               </div>
-              <blockquote className="text-gray-600 text-sm leading-relaxed mb-4 italic">
+              <blockquote
+                className="text-[#1A1A1A]/60 text-sm leading-relaxed mb-5"
+                style={{ fontFamily: "var(--font-display), serif", fontStyle: "italic", fontWeight: 300, fontSize: "1rem" }}
+              >
                 &ldquo;{review.text}&rdquo;
               </blockquote>
-              <footer className="flex items-center gap-2">
-                <div className="w-8 h-8 bg-[#C8332A]/10 rounded-full flex items-center justify-center">
-                  <svg className="w-4 h-4 text-[#C8332A]" fill="currentColor" viewBox="0 0 20 20">
-                    <path fillRule="evenodd" d="M10 9a3 3 0 100-6 3 3 0 000 6zm-7 9a7 7 0 1114 0H3z" clipRule="evenodd" />
-                  </svg>
-                </div>
-                <p className="text-gray-500 text-xs">{review.name}</p>
+              <footer>
+                <p className="text-[9px] uppercase tracking-[0.2em] text-[#6B6B6B]">{review.name}</p>
               </footer>
             </article>
           ))}
         </div>
 
-        <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
+        {/* Stats row */}
+        <div className="grid grid-cols-2 md:grid-cols-4 gap-px bg-[#A8884A]/10">
           {[
-            { stat: "2002", label: "Year Established" },
-            { stat: "4.5★", label: "Tripadvisor Rating" },
+            { stat: "2002", label: "Established" },
+            { stat: "4.5", label: "Tripadvisor Stars" },
             { stat: "120", label: "Guest Capacity" },
             { stat: "#6", label: "of 104 in Port Huron" },
           ].map((item) => (
-            <div key={item.label} className="text-center bg-white rounded-xl p-5 shadow-sm border border-gray-100">
+            <div key={item.label} className="text-center bg-white py-8 px-4">
               <div
-                className="text-3xl font-bold text-[#C8332A] mb-1"
-                style={{ fontFamily: "var(--font-oranienbaum), serif" }}
+                className="text-3xl font-light text-[#A8884A] mb-1"
+                style={{ fontFamily: "var(--font-display), serif" }}
               >
                 {item.stat}
               </div>
-              <p className="text-gray-500 text-xs font-medium">{item.label}</p>
+              <p className="text-[9px] uppercase tracking-[0.2em] text-[#6B6B6B]">{item.label}</p>
             </div>
           ))}
         </div>
+
       </div>
     </section>
   );

@@ -1,28 +1,26 @@
-@import url('https://fonts.googleapis.com/css2?family=Oranienbaum&family=Lato:wght@300;400;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400;1,600&family=DM+Sans:wght@300;400;500&display=swap');
 
 @import "tailwindcss";
 
 :root {
-  --background: #FFF8EE;
-  --foreground: #1E0E05;
+  --background: #F9F7F4;
+  --foreground: #1A1A1A;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --color-red: #C8332A;
-  --color-red-light: #D44035;
-  --color-cream: #FFF8EE;
-  --color-cream-dark: #F2E0C4;
-  --color-olive: #3D5C34;
-  --color-charcoal: #1E0E05;
-  --color-gold: #D4941A;
-  --color-gold-light: #E8A832;
+  --color-ink: #0F0F0F;
+  --color-gold: #A8884A;
+  --color-cream: #F9F7F4;
+  --color-surface: #F2EFE9;
+  --color-muted: #6B6B6B;
 }
 
 body {
   background: var(--color-cream);
-  color: var(--color-charcoal);
+  color: var(--color-foreground);
+  font-family: 'DM Sans', sans-serif;
 }
 
 html {

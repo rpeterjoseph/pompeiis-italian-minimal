@@ -27,13 +27,13 @@ export default function EventsPage() {
       />
 
       {/* Capacity highlight */}
-      <section className="py-6 bg-[#D4941A]">
+      <section className="py-6 bg-[#A8884A]">
         <div className="max-w-5xl mx-auto px-4 text-center">
           <p
-            className="text-[#1E0E05] font-bold text-lg"
-            style={{ fontFamily: "var(--font-oranienbaum), serif" }}
+            className="text-[#0F0F0F] font-bold text-lg"
+            style={{ fontFamily: "var(--font-display), serif" }}
           >
-            Pompeii&apos;s accommodates groups of <span className="text-[#C8332A]">up to 120 guests</span> for private on-site dining
+            Pompeii&apos;s accommodates groups of <span className="text-[#A8884A]">up to 120 guests</span> for private on-site dining
           </p>
         </div>
       </section>
@@ -48,26 +48,26 @@ export default function EventsPage() {
             className="h-80 mb-14"
           />
           <div className="text-center mb-12">
-            <p className="text-[#C8332A] text-sm font-semibold tracking-[0.2em] uppercase mb-3">Perfect For</p>
+            <p className="text-[#A8884A] text-sm font-semibold tracking-[0.2em] uppercase mb-3">Perfect For</p>
             <h2
-              className="text-4xl font-bold text-[#1E0E05] mb-4"
-              style={{ fontFamily: "var(--font-oranienbaum), serif" }}
+              className="text-4xl font-bold text-[#0F0F0F] mb-4"
+              style={{ fontFamily: "var(--font-display), serif" }}
             >
               Every Occasion
             </h2>
-            <div className="w-14 h-1 bg-[#D4941A] mx-auto rounded-full" />
+            <div className="w-14 h-1 bg-[#A8884A] mx-auto rounded" />
           </div>
 
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 mb-12">
             {eventTypes.map((event) => (
               <div
                 key={event.title}
-                className="bg-[#FFF8EE] rounded-2xl p-6 border border-[#D4941A]/15 hover:border-[#D4941A]/40 hover:shadow-md transition-all duration-200"
+                className="bg-[#F9F7F4] rounded p-6 border border-[#A8884A]/15 hover:border-[#A8884A]/40 hover:shadow-sm transition-all duration-200"
               >
                 <div className="text-3xl mb-3">{event.icon}</div>
                 <h3
-                  className="font-bold text-[#1E0E05] mb-2"
-                  style={{ fontFamily: "var(--font-oranienbaum), serif" }}
+                  className="font-bold text-[#0F0F0F] mb-2"
+                  style={{ fontFamily: "var(--font-display), serif" }}
                 >
                   {event.title}
                 </h3>
@@ -77,12 +77,12 @@ export default function EventsPage() {
           </div>
 
           {/* What to expect */}
-          <div className="bg-[#1E0E05] rounded-3xl p-8 sm:p-10 text-white">
+          <div className="bg-[#0F0F0F] rounded p-8 sm:p-10 text-white">
             <div className="grid md:grid-cols-2 gap-8 items-center">
               <div>
                 <h3
-                  className="text-2xl font-bold text-[#D4941A] mb-4"
-                  style={{ fontFamily: "var(--font-oranienbaum), serif" }}
+                  className="text-2xl font-bold text-[#A8884A] mb-4"
+                  style={{ fontFamily: "var(--font-display), serif" }}
                 >
                   What to Expect
                 </h3>
@@ -96,16 +96,16 @@ export default function EventsPage() {
                     "Warm, welcoming atmosphere that feels like a family gathering",
                   ].map((item) => (
                     <li key={item} className="flex items-start gap-2">
-                      <span className="text-[#D4941A] mt-0.5 flex-shrink-0">✓</span>
+                      <span className="text-[#A8884A] mt-0.5 flex-shrink-0">✓</span>
                       {item}
                     </li>
                   ))}
                 </ul>
               </div>
-              <div className="bg-white/5 rounded-2xl p-6 border border-white/10">
+              <div className="bg-white/5 rounded p-6 border border-white/10">
                 <p
                   className="text-white font-bold text-lg mb-2"
-                  style={{ fontFamily: "var(--font-oranienbaum), serif" }}
+                  style={{ fontFamily: "var(--font-display), serif" }}
                 >
                   Book Your Event
                 </p>
@@ -115,13 +115,13 @@ export default function EventsPage() {
                 <div className="flex flex-col gap-3">
                   <a
                     href="tel:+18109663400"
-                    className="flex items-center justify-center gap-2 bg-[#D4941A] hover:bg-[#E8A832] text-[#1E0E05] font-semibold px-5 py-3 rounded-full transition-all duration-200"
+                    className="flex items-center justify-center gap-2 bg-[#A8884A] hover:bg-[#B89A5C] text-[#0F0F0F] font-semibold px-5 py-3 rounded transition-all duration-200"
                   >
                     Call (810) 966-3400
                   </a>
                   <a
                     href="mailto:pompeiis@sbcglobal.net"
-                    className="flex items-center justify-center gap-2 border border-white/20 hover:border-white text-white font-semibold px-5 py-3 rounded-full transition-all duration-200"
+                    className="flex items-center justify-center gap-2 border border-white/20 hover:border-white text-white font-semibold px-5 py-3 rounded transition-all duration-200"
                   >
                     pompeiis@sbcglobal.net
                   </a>
